@@ -12,16 +12,16 @@ const About = () => {
         <div className={styles.about_images}>
           <img src={manThinking} alt="man-thinking" />
           <div>
-            <a target="_blank" href="https://www.instagram.com/uginemedia/">
+            <a target="_blank" href="https://www.instagram.com/">
               <FaInstagram />
             </a>
             <a
               target="_blank"
-              href="https://web.facebook.com/profile.php?id=61567097297991"
+              href="https://web.facebook.com/"
             >
               <FaFacebook />
             </a>
-            <a target="_blank" href="https://www.youtube.com/@uginemedia">
+            <a target="_blank" href="https://www.youtube.com/">
               <FaYoutube />
             </a>
           </div>

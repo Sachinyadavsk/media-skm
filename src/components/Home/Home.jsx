@@ -54,7 +54,7 @@ const Home = () => {
           <div>
             <a
               className={styles.header_anchor}
-              href="https://calendly.com/codingweb656/30min"
+              href="#"
             >
               Let's Connect
             </a>
@@ -71,7 +71,7 @@ const Home = () => {
             needs.
           </p>
           <div className={styles.hero_section_buttons}>
-            <a href="https://calendly.com/codingweb656/30min">Let's Connect</a>
+            <a href="#">Let's Connect</a>
             <a href="#portfolio">Check my work</a>
           </div>
           <p className={styles.brand_p}>
